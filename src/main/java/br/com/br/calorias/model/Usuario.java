@@ -2,9 +2,7 @@ package br.com.br.calorias.model;
 
 import jakarta.persistence.*;
 import lombok.*;
-import org.springframework.web.bind.annotation.RestController;
 
-@RestController
 @Getter @Setter
 @AllArgsConstructor
 @NoArgsConstructor
